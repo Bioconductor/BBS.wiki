@@ -4,13 +4,12 @@
 * zin2 - linux, new devel builds
 * moscato1 - windows (server 2008) new release builds
 * moscato2 - windows (server 2008) new devel builds
-* Start with BBS code. Make a new temp branch (back2hutch)
+* Start with BBS code. Make a new feature branch 
 * replace old machine names throughout with new
   (then go back and put in old machine names where they actually belong)
 * make sure there are appropriate dirs under 3.2 and 3.3
 * update README.md to reflect time zone, cloud>hutch changes...
 ...
-* when done merge back into master
 
 
 ## On hutch machines:
