@@ -30,3 +30,7 @@
 * update config.yaml with new builders
 * Brian - add config helper scripts
   
+## in cloud
+
+* Make AMIs of cloud machines (linux1/2, windows1/2)
+* Terminate instances, remove elastic IPs
