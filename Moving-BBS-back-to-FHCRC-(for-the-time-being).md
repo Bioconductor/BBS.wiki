@@ -1,0 +1,32 @@
+## Hutch machines:
+  
+* zin1 - linux, new release builds 
+* zin2 - linux, new devel builds
+* moscato1 - windows (server 2008) new release builds
+* moscato2 - windows (server 2008) new devel builds
+* Start with BBS code. Make a new temp branch (back2hutch)
+* replace old machine names throughout with new
+  (then go back and put in old machine names where they actually belong)
+* make sure there are appropriate dirs under 3.2 and 3.3
+...
+* when done merge back into master
+
+
+## On hutch machines:
+
+* remove svn's BBS working dir
+* git clone BBS code
+* remove old internal repos
+* remove old bbs-X.Y-* dirs
+* rsync internal repos from cloud machines
+* install updated ensemblVEP
+* make sure chown-rootadmin is present in the right place
+* set timezones back to west coast on macs
+* update crontabs
+* Make sure all machines can connect to master
+
+## in bioconductor.org
+
+* update config.yaml with new builders
+* Brian - add config helper scripts
+  
