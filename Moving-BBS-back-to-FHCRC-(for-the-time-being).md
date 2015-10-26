@@ -8,6 +8,7 @@
 * replace old machine names throughout with new
   (then go back and put in old machine names where they actually belong)
 * make sure there are appropriate dirs under 3.2 and 3.3
+* update README.md to reflect time zone, cloud>hutch changes...
 ...
 * when done merge back into master
 
