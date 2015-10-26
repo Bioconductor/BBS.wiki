@@ -16,9 +16,9 @@
 
 * remove svn's BBS working dir
 * git clone BBS code
-* remove old internal repos
-* remove old bbs-X.Y-* dirs
-* rsync internal repos from cloud machines
+* ~~remove old internal repos~~
+* remove old bbs-X.Y-* dirs (done on zin2, not needed (?) on zin1)
+* ~~rsync internal repos from cloud machines~~
 * install updated ensemblVEP
 * make sure chown-rootadmin is present in the right place
 * set timezones back to west coast on macs
