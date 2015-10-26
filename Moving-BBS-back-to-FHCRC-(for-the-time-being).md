@@ -25,6 +25,8 @@
 * set timezones back to west coast on macs
 * update crontabs
 * Make sure all machines can connect to master
+* Install R-devel on zin2, moscato2
+* install R-3.2.2 on zin1, R-patched on moscato1
 
 ## in bioconductor.org
 
