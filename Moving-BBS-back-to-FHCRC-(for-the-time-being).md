@@ -11,6 +11,7 @@
 * update README.md to reflect time zone, cloud>hutch changes...
 * add info about getting into hutch network to credentials google doc
 * make sure master builders have permission to push reports to S3
+* update zins/moscatos, reboot if necessary
 ...
 
 
