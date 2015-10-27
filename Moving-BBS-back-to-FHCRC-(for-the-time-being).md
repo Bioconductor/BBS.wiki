@@ -10,6 +10,7 @@
 * make sure there are appropriate dirs under 3.2 and 3.3
 * update README.md to reflect time zone, cloud>hutch changes...
 * add info about getting into hutch network to credentials google doc
+* make sure master builders have permission to push reports to S3
 ...
 
 
